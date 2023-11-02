@@ -1,5 +1,5 @@
 Lors du passage du mode historique au mode standard des nouveaux capteurs sont créés et ne sont plus liés aux anciens.
-Pour les raccrocher, une solution est d'utiliser le plugin SQLite Web pour executer ces requètes (en ayant fait une sauvegarde avant bien sûr) :
+Pour les raccrocher, une solution est d'utiliser le plugin SQLite Web pour executer ces requêtes (en ayant fait une sauvegarde avant bien sûr) :
 
 Old : sensor.linky_index_option_base
 New : sensor.linky_energie_active_soutiree_totale
