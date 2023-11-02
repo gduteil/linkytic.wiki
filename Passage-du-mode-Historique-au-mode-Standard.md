@@ -2,6 +2,7 @@ Lors du passage du mode historique au mode standard des nouveaux capteurs sont c
 Pour les raccrocher, une solution est d'utiliser le plugin SQLite Web pour executer ces requètes (en ayant fait une sauvegarde avant bien sûr) :
 
 -- Old : sensor.linky_index_option_base
+
 -- New : sensor.linky_energie_active_soutiree_totale
  
 -- Add last sum from old sensor to all new sensors values (long term)
