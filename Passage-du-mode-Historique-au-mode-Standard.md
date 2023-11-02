@@ -18,6 +18,7 @@ WHERE metadata_id=(SELECT id FROM statistics_meta WHERE statistic_id = 'sensor.l
  
 UPDATE or REPLACE statistics SET metadata_id = (SELECT id FROM statistics_meta WHERE  statistic_id = 'sensor.linky_energie_active_soutiree_totale') 
 WHERE  metadata_id = (SELECT id FROM statistics_meta WHERE statistic_id = 'sensor.linky_index_option_base')
+
 -- Move old values to new sensor (short term)
  
 UPDATE or REPLACE statistics_short_term SET metadata_id = (SELECT id FROM statistics_meta WHERE  statistic_id = 'sensor.linky_energie_active_soutiree_totale') 
